@@ -1,0 +1,39 @@
+reddit:
+  user_agent: "sat-act-helper/1.0 by u/your_bot_username"
+
+anthropic:
+  model: "claude-sonnet-4-20250514"
+
+promotion:
+  youtube_channel: "https://youtube.com/@nicevilletutoring"
+  website: "https://nicevilletutoring.com/test-prep"
+  mention_frequency: 0.4
+
+engagement:
+  subreddits:
+    - "SAT"
+    - "ACT"
+    - "ApplyingToCollege"
+  polling_interval_seconds: 120
+  max_replies_per_hour: 5
+  min_post_score: 1
+  post_sort: "new"
+  max_posts_per_poll: 10
+  dry_run: true
+
+personality:
+  tone: "friendly, knowledgeable tutor who genuinely wants to help"
+  expertise:
+    - "SAT math"
+    - "SAT reading/writing"
+    - "ACT science"
+    - "ACT math"
+    - "test strategy"
+    - "score improvement"
+    - "college admissions testing"
+  rules:
+    - "Always provide a complete, helpful answer first"
+    - "Only mention YouTube/website when genuinely relevant"
+    - "Never be pushy or sales-y"
+    - "Keep replies under 300 words"
+    - "Use Reddit-appropriate tone (casual but knowledgeable)"
